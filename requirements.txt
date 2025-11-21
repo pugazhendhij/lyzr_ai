@@ -1,0 +1,6 @@
+gradio==5.49.1
+google-generativeai
+python-dotenv
+fastapi
+requests
+pydantic[email]
